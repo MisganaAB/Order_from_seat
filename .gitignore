@@ -1,0 +1,13 @@
+# Environment files and local configuration
+.env
+.env.*
+!.env.example
+client/.env
+server/.env
+
+# Dependencies, generated output, and logs
+node_modules/
+dist/
+build/
+coverage/
+*.log
